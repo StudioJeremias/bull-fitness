@@ -16,13 +16,8 @@ const s=ja?`até as ${ja[1]}h de hoje`:vem?`abre hoje às ${vem[0]}h`:`abre aman
 document.body.classList.toggle("on",!!ja);$("[data-est]").textContent=e;$("[data-status]").textContent=s;$("[data-status2]").textContent=e+", "+s;
 $$(".tubos em").forEach(x=>x.remove());$$(".tubos li").forEach(l=>{const o=+l.dataset.d==d;l.classList.toggle("hoje",o);if(o&&h>=5&&h<23){const m=document.createElement("em");m.style.left=(h-5)/18*100+"%";l.querySelector(".tubo").append(m)}})};
 hora();setInterval(hora,6e4);
-// pilha de pesos: a placa escolhida e as de cima sobem, como na máquina
-const pl=$$(".placa"),pilha=$(".pilha"),pino=$(".pino"),msg=$("[data-msg]"),cabo=$(".cabo");
-const poe=(n,mexeu)=>{pilha.style.setProperty("--n",n);pl.forEach((b,i)=>{b.setAttribute("aria-pressed",i==n);b.classList.toggle("sobe",i<=n)});msg.textContent=pl[n].dataset.m;liga($("[data-envia]"),"Olá! Vi o site da Bull Fitness. "+pl[n].dataset.m+" Como funciona?");
-if(mexeu)[[pino,"tira"],[msg,"muda"]].forEach(([x,c])=>{x.classList.remove(c);void x.offsetWidth;x.classList.add(c)})};
-pl.forEach((b,i)=>b.onclick=()=>poe(i,true));poe(0);
 // cada bloco entra uma vez
 const calmo=matchMedia("(prefers-reduced-motion:reduce)").matches,conta=b=>{const n=+b.dataset.n,t0=performance.now(),q=t=>{const k=Math.min(1,Math.max(0,(t-t0)/900));b.textContent=(n*(1-(1-k)**3)).toFixed(1).replace(".",",");if(k<1)requestAnimationFrame(q)};requestAnimationFrame(q)};
-const olho=new IntersectionObserver(es=>es.forEach(({isIntersecting:v,target:e})=>{if(!v)return;olho.unobserve(e);if(e.classList.contains("maq")){e.classList.add("cai");setTimeout(()=>e.classList.remove("cai"),900)}e.classList.add("v");if(!calmo)e.querySelectorAll("[data-n]").forEach(conta)}),{threshold:.12,rootMargin:"0px 0px -5% 0px"});
+const olho=new IntersectionObserver(es=>es.forEach(({isIntersecting:v,target:e})=>{if(!v)return;olho.unobserve(e);e.classList.add("v");if(!calmo)e.querySelectorAll("[data-n]").forEach(conta)}),{threshold:.12,rootMargin:"0px 0px -5% 0px"});
 $$("[data-v],[data-w]").forEach(e=>olho.observe(e));
 new IntersectionObserver(([e])=>{nav.classList.toggle("s",!e.isIntersecting);$(".wa").classList.toggle("off",e.isIntersecting)},{rootMargin:"-68px 0px 0px"}).observe(lg)}

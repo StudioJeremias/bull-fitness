@@ -42,18 +42,6 @@ h2{font-size:clamp(42px,6vw,84px)}
 .fila{display:flex;gap:12px;margin-top:12px}.fila figure{flex:var(--r) 1 0;overflow:hidden;border-radius:4px}.fila img{width:100%;transition:transform .7s var(--e)}.fila figure:hover img{transform:scale(1.035)}
 .tem{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:34px;font-weight:500;font-size:18px}.tem li{position:relative;padding-left:18px}.tem li:before{content:"";position:absolute;left:0;top:.36em;width:5px;height:.85em;background:var(--v)}
 /* carga */
-.car{overflow:clip;background:var(--c);color:var(--k);padding:clamp(76px,9vw,120px) 0}.car__g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,110px);align-items:center}
-.car__t p{max-width:42ch;margin:22px 0 26px;font-size:18px;color:#474240}.car blockquote{font-size:22px;font-weight:600;line-height:1.4;border-left:5px solid var(--v);padding-left:18px;margin-bottom:28px;min-height:62px;display:flex;align-items:center;max-width:26em}.muda{animation:surge .4s var(--e)}
-.maq{position:relative;padding:86px 0 0;max-width:520px;width:100%;justify-self:end}
-.cabo{position:absolute;left:50%;top:0;width:6px;margin-left:-3px;height:90px;background:var(--k);transform-origin:top;transition:transform .5s cubic-bezier(.3,1.5,.5,1);transform:scaleY(.72)}
-.pilha{position:relative;display:grid;gap:5px;--n:0}
-.placa{position:relative;height:66px;background:var(--k);color:#fff;border-radius:5px;display:flex;align-items:center;gap:22px;padding:0 74px 0 22px;text-align:left;font-weight:600;font-size:18px;transition:transform .5s cubic-bezier(.3,1.5,.5,1),background .2s}
-.placa:after{content:"";position:absolute;right:26px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:#4a4442}
-.placa b{font:700 30px/1 var(--t);width:62px;flex:none}.placa small{font:500 14px "Instrument Sans",sans-serif;margin-left:4px;color:#C9C5C3}
-.placa:hover{background:#2a2626}.placa.sobe{transform:translateY(-24px)}
-.pino{position:absolute;right:-14px;top:0;width:62px;height:24px;margin-top:21px;border-radius:12px;background:var(--v);box-shadow:inset -20px 0 0 #A8060F;pointer-events:none;transform:translateY(calc(var(--n)*71px - 24px));transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
-.pino.tira{animation:tira .5s var(--e)}@keyframes tira{40%{right:-46px}}
-.base{display:block;height:12px;margin:8px -14px 0;background:var(--k);border-radius:3px}
 /* horario */
 .hor{padding:clamp(76px,9vw,120px) 0}.hor__h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(30px,4vw,54px)}.est{font-weight:600;font-size:18px}.est .luz{color:var(--v)}
 .tubos li{display:grid;grid-template-columns:64px 1fr 190px;align-items:center;gap:22px;padding:12px 0}.tubos b{font:700 25px/1.3 var(--t);text-transform:uppercase}
@@ -77,16 +65,24 @@ h2{font-size:clamp(42px,6vw,84px)}
 .js .fatos li{opacity:0}.js .fatos .v li{opacity:1;transition:opacity .5s}.js .fatos .v li+li{transition-delay:.12s}.js .fatos .v li:last-child{transition-delay:.24s}
 .js figure img{clip-path:inset(0 0 100% 0)}.js figure.v img{clip-path:inset(0);transition:clip-path .9s calc(var(--i,0)*120ms) var(--e),transform .7s var(--e)}
 .js .tem li{opacity:0;transform:translateX(-14px)}.js .tem.v li{opacity:1;transform:none;transition:.45s calc(var(--i)*60ms) var(--e)}
-.js .maq:not(.v) .placa{transform:translateY(-190px);opacity:0}.js .maq .placa{transition:transform .5s cubic-bezier(.3,1.3,.5,1),opacity .2s,background .2s}.js .maq:not(.v) .pino{right:-90px;opacity:0}.js .maq .pino{transition:transform .5s cubic-bezier(.3,1.5,.5,1),right .4s .55s var(--e),opacity .2s .55s}.js .maq.cai .placa{transition-delay:calc((4 - var(--i))*70ms)}
 .js .tubo i{opacity:.08}.js .tubos.v .tubo i{opacity:1;animation:acende .7s calc(var(--i)*110ms) steps(1) backwards}@keyframes acende{0%{opacity:.08}18%{opacity:1}28%{opacity:.15}46%{opacity:.9}56%{opacity:.25}72%{opacity:1}}
 .js .mapa{opacity:0}.js .mapa.v{opacity:1;transition:opacity .6s}
 .js .fim__t .fb{transform:translateY(-90px) scale(.7);opacity:0}.js .fim__t.v .fb{transform:none;opacity:1}.js .fim__t.v:hover .fb{transform:scale(1.05) translateY(14px)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 @media(max-width:880px){.nav__l{display:none}.nav__burger{display:block;margin-right:-9px}.nav__in{gap:12px}.nav.open .nav__mobile{display:flex}
-.car__g,.loc__g,.fim__g{grid-template-columns:1fr}.maq{justify-self:start;padding-right:14px;max-width:534px}.base{margin-right:-14px}.pino{right:-14px}.foot__in{grid-template-columns:1fr 1fr}.fim__t{max-width:300px;justify-self:center}}
+.loc__g,.fim__g{grid-template-columns:1fr}.foot__in{grid-template-columns:1fr 1fr}.fim__t{max-width:300px;justify-self:center}}
 @media(max-width:600px){.wrap{width:calc(100% - 40px)}.topo{min-height:calc(100svh - 168px)}.topo__l{width:min(90vw,(100svh - 420px)*1.253)}
 .fatos ul{grid-template-columns:1fr;text-align:left}.fatos li+li{border:0;border-top:1px solid #ffffff59}.fatos a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}.fatos b{font-size:17px}.fatos li b+span{font-size:15px;text-align:right}
 .fila{flex-wrap:wrap;gap:10px;margin-top:10px}.fila figure{flex:1 1 calc(50% - 5px)}.fila figure:nth-child(1):nth-last-child(2),.fila figure:nth-child(2){flex-basis:100%}.fila:nth-of-type(2) figure:nth-child(2){order:-1}
-.tubos li{grid-template-columns:44px 1fr;gap:6px 14px;padding:10px 0}.tubos b{font-size:21px}.hh{grid-column:2;font-size:15px}.placa{padding:0 62px 0 16px;gap:12px;font-size:16.5px}.placa b{font-size:27px;width:56px}
+.tubos li{grid-template-columns:44px 1fr;gap:6px 14px;padding:10px 0}.tubos b{font-size:21px}.hh{grid-column:2;font-size:15px}
 .foot__in{grid-template-columns:1fr;gap:22px}.ctas .btn{flex:1 1 auto}}
+/* O que tem: objetiva, no vermelho do touro */
+.oq{background:var(--v);color:#fff;padding:clamp(76px,9vw,128px) 0}.oq__h{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 64px;align-items:end;margin-bottom:clamp(36px,5vw,60px)}.oq h2{margin:0}.oq__h p{font-size:19px;line-height:1.55;max-width:38ch;color:#ffffffe0}
+.oq__g{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid #ffffff73;margin-bottom:clamp(36px,5vw,56px)}.oq__g li{padding:26px 26px 8px 0;border-right:1px solid #ffffff40}.oq__g li+li{padding-left:26px}.oq__g li:last-child{border-right:0}
+.oq__n{display:block;font:700 15px var(--t);letter-spacing:.12em;color:var(--k);margin-bottom:16px}.oq__g h3{font:700 clamp(26px,2.4vw,34px)/1.05 var(--t);text-transform:uppercase;margin:0 0 10px}.oq__g p{color:#ffffffe0;line-height:1.55}
+.oq .btn{flex:0 0 auto}.oq :focus-visible{outline-color:#fff}
+.js .oq__g li{transition:opacity .8s var(--e) calc(var(--i)*.1s),transform .8s var(--e) calc(var(--i)*.1s)}.js .oq__g li:not(.v){opacity:0;transform:translateY(24px)}
+@media(max-width:880px){.oq__h{grid-template-columns:1fr}.oq__g{grid-template-columns:1fr 1fr}.oq__g li:nth-child(2){border-right:0}.oq__g li:nth-child(3){padding-left:0}.oq__g li:nth-child(n+3){border-top:1px solid #ffffff40}}
+@media(max-width:560px){.oq__g{grid-template-columns:1fr}.oq__g li,.oq__g li+li{padding:22px 0 18px;border-right:0}.oq__g li+li{border-top:1px solid #ffffff40}}
+@media(prefers-reduced-motion:reduce){.js .oq__g li{opacity:1!important;transform:none!important}}
